@@ -20,7 +20,7 @@ Masters in Computer Science Student & Writer
 You can read or download the complete novel here:
 
 🔗 Google Drive Link:  
-PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE
+http://bit.ly/3NaG9zp
 
 ## © Copyright
 © 2025 Arjun Madhu. All rights reserved.

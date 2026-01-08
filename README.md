@@ -1,6 +1,6 @@
 # the-silence-between-footsteps
 An original English novel by Arjun Madhu
-# The Silence Between Footsteps 💔
+# The Silence Between Footsteps 
 
 An original English novel exploring how some love stories
 do not end happily — not because of hatred,
